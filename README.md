@@ -894,7 +894,6 @@ I have kept the test cases focused on the parts that could most easily go wrong.
 | UART byte order | Checks that 10 key bytes and 8 plaintext bytes are received in the correct order, and that 8 ciphertext bytes are returned. | Record the end-to-end result. |
 | Physical chip test | Checks communication through an external USB-to-UART adapter. | Add the measured result once the chip has been tested. |
 
-> **Keeping the results honest:** the test cases are not the same as proof that they have all passed. I still need to save the actual output from a complete run and add the results here.
 
 ## Getting it ready for the chip
 
