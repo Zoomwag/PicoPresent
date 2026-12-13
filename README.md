@@ -10,6 +10,9 @@
 **Language:** Verilog  
 **Target:** GF180MCU ASIC
 
+# Reviewrs
+
+the resason it is 2 repos is becasuse we didnt want to mess of the compliataion of each one
 **William's_Repo_(Reviewers look here!):** https://github.com/WilliD123/Williams-PicoPresent
 
 [ASIC demo ↗](https://gds-viewer.tinytapeout.com/?pdk=gf180mcuD&model=https%3A%2F%2Fzoomwag.github.io%2FPicoPresent%2F%2Ftinytapeout.oas)
